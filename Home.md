@@ -1,11 +1,6 @@
 Welcome to the Humidity-temperature-sensing# # -project wiki!
 
-#IOT: Humidity & Temperature
+Over here we have given detailed information about our project. All this information is in the form of tasks. Following are the tasks of our project.
 
-Step1: To install ESP32 board in Arduino IDE follow the instructions available by clicking on the link below
-https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
-
-Step2: Installing the required libraries in the Arduino IDE:
-Goto sketch >> include libraries >> Manage libraries
-Install the following libraries:
+Task 1.
 
