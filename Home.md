@@ -15,6 +15,8 @@ In task 1 we 1st ordered the required components for setting up the project. The
 
 We need 5 esp32 feather huzzah because all these 5 esp32 are going to be used on different locations on campus for sensing temperature and humidity purposes.
 
+
+
 # Task 2 
 
 After receiving the order we started setting up our hardware. DHT11 is a 3 pin sensor in which pin 1 is Vcc, Pin 2 is data which will be connected to anyone of the GPIO pins of esp32 and 3rd pin is ground. The picture below shows the DHT11 sensor. 
@@ -119,3 +121,4 @@ In this task, we are going to set up adafruit.io for monitoring and managing the
 6)      After this Check your dashboard on Adafruit IO, and you should see the line chart update with the changes in temperature and humidity.
 
 ![](https://storage.cloudconvert.com/tasks/f2564600-df45-46ff-88f4-ef87fe106cba/Picture17.jpg?AWSAccessKeyId=cloudconvert-production&Expires=1607879286&Signature=ChlgefklyKyiPyeWolJw3QZYbR8%3D&response-content-disposition=inline%3B%20filename%3D%22Picture17.jpg%22&response-content-type=image%2Fjpeg)
+
