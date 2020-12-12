@@ -2,7 +2,7 @@ Welcome to the Humidity-temperature-sensing# # -project wiki!
 
 Over here we have given detailed information about our project. All this information is in the form of tasks. Following are the tasks of our project.
 
-# **Task 1 **
+# Task 1
 
 In task 1 we 1st ordered the required components for setting up the project. The order included - 
 
@@ -12,27 +12,27 @@ In task 1 we 1st ordered the required components for setting up the project. The
 
 We need 5 esp32 feather huzzah because all these 5 esp32 are going to be used on different locations on campus for sensing temperature and humidity purposes.
 
-## **Task 2** 
+# Task 2 
 
-After receiving the order we started setting up our hardware. DHT11 is a 3 pin sensor in which pin 1 is Vcc, Pin 2 is data which will be connecetd to anyone of the GPIO pins of esp32 and 3rd oun is ground. Picture belwo shows the DHT11 sensor. 
+After receiving the order we started setting up our hardware. DHT11 is a 3 pin sensor in which pin 1 is Vcc, Pin 2 is data which will be connected to anyone of the GPIO pins of esp32 and 3rd pin is ground. The picture below shows the DHT11 sensor. 
 
 ![](https://components101.com/sites/default/files/component_pin/DHT11%E2%80%93Temperature-Sensor-Pinout.jpg) 
 
 
-All the DHT11 sensors were connected to the esp32 correctly.The figure below shows the connection of the DHT 11 sensor to the feather huzzah
+All the DHT11 sensors were connected to the esp32 correctly. The figure below shows the connection of the DHT 11 sensor to the feather huzzah
 
 ![](https://cdn-learn.adafruit.com/assets/assets/000/039/485/large1024/weather_dht22_fritzing.png?1487612855)
 
-Once all the harware was connecetd proper we started with the coding part.
+Once all the hardware was connected properly we started with the coding part.
 
 
 # Task 3
 
-In this task, we are going to talk about the coding involved in this project. Before starting the coing part of the project we need to install the Arduino IDE. We have chosen Arduino IDE because Arduino IDE supports esp32 and also it is very easy to use. 
+In this task, we are going to talk about the coding involved in this project. Before starting the coding part of the project we need to install the Arduino IDE. We have chosen Arduino IDE because Arduino IDE supports esp32 and also it is very easy to use. 
 
 ### Step 1 
 
-First we need to install esp32 in arduino IDE which you can find in the link below [How to install esp32 in Arduino IDE](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/)
+First, we need to install esp32 in Arduino IDE which you can find in the link below [How to install esp32 in Arduino IDE](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/)
 
 ### Step 2 
 
@@ -58,10 +58,10 @@ After step 1 we need to install all the required libraries for this project. For
 
 ### Step 3
 
-In this step we will start the coding part. We have attached the code in the code section of this gihub page.
+In this step, we will start the coding part. We have attached the code in the code section of this GitHub page.
 
 **1)	Adafruit IO Config:-**
-To configure the network settings in the sketch. You will need to set your Adafruit IO username in the IO_USERNAME define, and your Adafruit IO key in the IO_KEY define and you can find this key in the settings section. We are using adafruit.io as online IoT platform to monitor and manage the data. We will discuss about this more in the next task which involves setting up Adafruit.io. Picture below shows the netwrok config code part.
+To configure the network settings in the sketch. You will need to set your Adafruit IO username in the IO_USERNAME define, and your Adafruit IO key in the IO_KEY define and you can find this key in the settings section. We are using adafruit.io as an online IoT platform to monitor and manage the data. We will discuss this more in the next task which involves setting up Adafruit.io. The picture below shows the network config code part.
 
 
 ![](https://cdn-learn.adafruit.com/assets/assets/000/039/317/large1024/adafruit_io_03_config.png?1487185264)
@@ -89,7 +89,7 @@ Upload the sketch to your board, and open the Arduino Serial Monitor. Your board
 After completing this task we are going to start with setting up Adafruit.io.
 
 # Task 4
-In this task, we are going to set up adafruit.io for monitoring and managing the data. First creat a new account on adafruit.io and then follow the steps below:-  
+In this task, we are going to set up adafruit.io for monitoring and managing the data. First create a new account on adafruit.io and then follow the steps below:-  
 
 1)	log in to Adafruit io and create a new dashboard
 2)	Create a feed called Temperature
