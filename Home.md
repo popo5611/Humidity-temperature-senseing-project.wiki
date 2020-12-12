@@ -122,3 +122,8 @@ In this task, we are going to set up adafruit.io for monitoring and managing the
 
 ![](https://storage.cloudconvert.com/tasks/f2564600-df45-46ff-88f4-ef87fe106cba/Picture17.jpg?AWSAccessKeyId=cloudconvert-production&Expires=1607879286&Signature=ChlgefklyKyiPyeWolJw3QZYbR8%3D&response-content-disposition=inline%3B%20filename%3D%22Picture17.jpg%22&response-content-type=image%2Fjpeg)
 
+# Task 5
+
+In this task, Our team decided to test one of the five esp32 boards to verify whether the project setup is working properly or not and also to detect any kind of fault and to rectify them in the future. So we decided to test the setup at KL022 Marksapce wood storage at the University of Dayton because woods get easily rotten in improper temperature and humidty and they require special care and devices to maintain appropriate temperature and humidity. The link below shows the live feed of one of the sensors which is in the wood storage.
+
+[DHT11 sensor live feed from wood storage.](https://io.adafruit.com/eshwar_aradhya/dashboards/esp32-dht-2)
