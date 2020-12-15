@@ -94,7 +94,7 @@ Upload the sketch to your board, and open the Arduino Serial Monitor. Your board
 After completing this task we are going to start with setting up Adafruit.io.
 
 # Task 4
-In this task, we are going to set up adafruit.io for monitoring and managing the data. First create a new account on adafruit.io and then follow the steps below:-  
+In this task, we are going to set up adafruit.io for monitoring and managing the data. First, create a new account on adafruit.io and then follow the steps below:-  
 
 1)	log in to Adafruit io and create a new dashboard
 2)	Create a feed called Temperature
@@ -129,3 +129,23 @@ In this task, Our team decided to test one of the five esp32 boards to verify wh
 
 ![](https://storage.cloudconvert.com/tasks/16971804-273f-429a-b8b6-94d897ae8fc9/pppp.jpg?AWSAccessKeyId=cloudconvert-production&Expires=1607880835&Signature=aILAAh0yJpHSrNgAd0ksbLU6tKM%3D&response-content-disposition=inline%3B%20filename%3D%22pppp.jpg%22&response-content-type=image%2Fjpeg)
 
+![](https://storage.cloudconvert.com/tasks/08e45805-73c0-42bd-9d8a-f83f11a3572e/t5%201.jpg?AWSAccessKeyId=cloudconvert-production&Expires=1608128221&Signature=yvk6veqfACoz2OJ5f0gzHlFUgX4%3D&response-content-disposition=inline%3B%20filename%3D%22t5%201.jpg%22&response-content-type=image%2Fjpeg)
+
+This is the live feed for the temperature sensor in KL022. The feed is filtered to show a 24-hour window, from December 11, 2020, at 3 PM to December 12, 2020, at 3 PM. The feed shows that, in this 24-hour window, the temperature in KL022 varied from 76.3°F to 77.0°F. 
+
+
+![](https://storage.cloudconvert.com/tasks/7c61d774-a9cb-4dd9-bd63-f8a5bff0888f/t5%202.jpg?AWSAccessKeyId=cloudconvert-production&Expires=1608128322&Signature=0B8WfM1FrzlW2jTh0BUnWbuLjjA%3D&response-content-disposition=inline%3B%20filename%3D%22t5%202.jpg%22&response-content-type=image%2Fjpeg)
+
+This is the live feed for the humidity sensor in KL022. This feed is filtered to the same 24-hour window as the temperature sensor. The feed shows that in this window, the humidity ranged from 24% to 33
+
+Every sensor that is connected to Adafruit.io will have a feed just like the above two that brings in live data at a consistent, user-set interval. The feed contains two parts: the line graph, shown in the two above figures, and a table of data points directly from the sensor. An example of this table, taken from the temperature feed, is shown below. 
+
+![](https://storage.cloudconvert.com/tasks/1700a2a9-3f94-4fa8-9f0e-80443b78e8b7/t5%203.jpg?AWSAccessKeyId=cloudconvert-production&Expires=1608128398&Signature=Zj2w2qLPcCFvOu7HpvQYouRrFQY%3D&response-content-disposition=inline%3B%20filename%3D%22t5%203.jpg%22&response-content-type=image%2Fjpeg)
+
+As the figure shows, data is set to be collected by this sensor every 5 seconds. So, when looking at a feed, the line graph is useful for getting an overall picture of what the sensor is collecting (especially to see if there are any sudden anomalies), and the data table is useful for analyzing a period of time in very high definition. If the user desires, the data table can be exported from Adafruit.io to the user’s computer in a .csv or a .json file. 
+
+Finally, the user may desire to view the data in a different manner than is offered by the feed. In this case, dashboards are useful. A dashboard showing both the temperature and humidity measured in KL022 is shown below
+
+![](https://storage.cloudconvert.com/tasks/f5f733ed-1904-4068-9410-94b758012d3d/t5%204.jpg?AWSAccessKeyId=cloudconvert-production&Expires=1608128474&Signature=hXHDdhzTAbVDczjIP3i5wC7gv2Y%3D&response-content-disposition=inline%3B%20filename%3D%22t5%204.jpg%22&response-content-type=image%2Fjpeg)
+
+As the figure shows, both temperature and humidity share an axis in this dashboard, so it is not very useful for reading precise data. However, it is very useful for seeing general trends. Dashboards offer a lot of flexibility, so the user could have four temperature sensors on one chart to compare them quickly, or a gauge to see the humidity of a sensor in real-time, among other things. 
